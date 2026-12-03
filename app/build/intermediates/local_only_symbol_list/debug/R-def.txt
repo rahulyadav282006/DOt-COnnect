@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color bg_dark
+color canvas_bg
+color card_dark
+color char_color
+color cyan_accent
+color emerald_win
+color muted_text
+color rose_fail
+color white_text
+id btnPlay
+id gameView
+id screenGame
+id screenTitle
+id tvTargetSequence
+id tvTimer
+layout activity_main
+string app_name
+string play_button
+string rule_desc
+string rule_header
+string title_name
+style Theme.DotCipher

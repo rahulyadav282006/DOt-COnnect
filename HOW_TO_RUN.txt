@@ -1,0 +1,33 @@
+=========================================================
+DOT CIPHER: STRIKE - ANDROID PROJECT INSTRUCTIONS
+=========================================================
+
+Location: D:\DotCipherGame
+
+HOW TO OPEN & RUN IN ANDROID STUDIO:
+-------------------------------------
+1. Open Android Studio on your PC.
+2. Click "Open" (or File -> Open).
+3. Navigate to and select the folder:
+   D:\DotCipherGame
+4. Click "OK". Android Studio will automatically sync the Gradle files.
+5. Connect your Android phone via USB (with USB Debugging enabled) OR start an Android Emulator.
+6. Click the Green "Run" ▶ button (or press Shift + F10).
+7. The app will install and open on your Android device!
+
+HOW TO GENERATE AN APK TO INSTALL ON ANY PHONE:
+----------------------------------------------
+1. In Android Studio, click "Build" on the top menu bar.
+2. Select "Build Bundle(s) / APK(s)" -> "Build APK(s)".
+3. Once completed, a pop-up in the bottom-right corner will say "APK(s) generated successfully". Click "locate".
+4. Transfer the 'app-debug.apk' file to your phone and install it directly!
+
+GAMEPLAY RULES IMPLEMENTED:
+---------------------------
+- Screen 1: Title Screen with 'PLAY GAME (1 MINUTE)' button.
+- Screen 2: Freeform scatter of A-Z, a-z, 1-10, symbols (@, #, $, *, etc.).
+- Target Sequences: Words+numbers (HOME7, CLOUD9), numbers+symbols (8#2$, 9@4*), long ciphers (H4CK3R, CIPHER9).
+- Instant Game Over: If ANY letter/symbol is in the middle of a connected line, sudden death triggers and moves to the next word!
+- No undo, no reset, no hints.
+- 60-Second countdown timer.
+=========================================================

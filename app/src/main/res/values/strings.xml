@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DOt COnnect</string>
+    <string name="title_name">DOt COnnect</string>
+    <string name="play_button">PLAY GAME (1 MINUTE)</string>
+    <string name="rule_header">SUDDEN DEATH RULES</string>
+    <string name="rule_desc">1. Connect target dots in order.\n2. Obstacle in middle = INSTANT GAME OVER!\n3. No undo. No hints. 60 seconds.</string>
+</resources>
