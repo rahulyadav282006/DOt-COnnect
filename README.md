@@ -96,32 +96,6 @@ Simply open the `index.html` file in any modern web browser (Google Chrome, Safa
 
 ---
 
-## 📤 Pushing to GitHub
-
-To push this project to your GitHub repository:
-
-```bash
-# 1. Initialize git (if not already done)
-git init
-
-# 2. Add all files (.gitignore automatically excludes cache & build files)
-git add .
-
-# 3. Create initial commit
-git commit -m "feat: initial commit of DOt COnnect game"
-
-# 4. Set main branch
-git branch -M main
-
-# 5. Link your GitHub remote repository
-git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY_NAME>.git
-
-# 6. Push to GitHub
-git push -u origin main
-```
-
----
-
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE) — free to modify, distribute, and publish.
